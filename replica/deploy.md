@@ -42,8 +42,8 @@ Ajouté pendant cette étape :
 - [ ] Authentication → SMTP : **SMTP personnalisé avec Resend** (le SMTP par défaut de Supabase est très limité et n'est pas fait pour la production).
 
 ### Twilio (textos)
-- [ ] Numéro canadien (local 514/438 ou sans frais) dans un **Messaging Service**.
-- [ ] Enregistrement exigé pour envoyer des textos d'application (A2P 10DLC pour un numéro local, ou vérification du numéro sans frais). Compter des jours, pas des minutes.
+- [ ] **Numéro sans frais canadien** (833, 844, 855…) dans un **Messaging Service**. **Pas de numéro local (514/438)** : selon les guides de Twilio, les opérateurs canadiens interdisent les textos d'application envoyés depuis un numéro local ; ils seraient filtrés. (Vérifié le 2026-12-04 : twilio.com/en-us/guidelines/ca/sms et le guide « Best Practices for Scaling with Messaging Services ».)
+- [ ] **Toll-Free Verification** (Phone Numbers → Regulatory Compliance → Toll-Free Verifications). Type : entreprise individuelle (sole proprietorship), pas besoin de numéro d'entreprise. Il faut une adresse et un site web : `https://buddyandbeer.ca` doit donc être en ligne avec ses pages `/confidentialite` et `/conditions` (Twilio les regarde). Compter de quelques jours à quelques semaines.
 - [ ] Messaging Service → Integration → webhook entrant : `https://<domaine>/api/webhooks/twilio/sms` (POST) ; statut : `https://<domaine>/api/webhooks/twilio/status`.
 - [ ] Lire la page de prix de Twilio pour le Canada et noter le coût par texto dans `pricing.md`.
 

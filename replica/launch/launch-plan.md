@@ -11,7 +11,7 @@
 | ☐ | **Sentry** (erreurs, navigateur et serveur) + alerte par texto si le cron des rappels ne roule pas pendant 10 minutes | Un rappel manqué le jeudi soir, c'est exactement la plainte qu'on règle |
 | ☐ | Une page d'état publique (ex. `/etat` : dernier cron, file d'envoi) | Preuve visible de fiabilité, sans fausse preuve |
 | ☐ | **Analytique respectueuse de la vie privée** (PostHog avec IP masquée, ou Plausible), avec 4 événements seulement : `equipe_creee`, `match_ajoute`, `premiere_reponse_texto`, `spare_embarque` | Mesurer si la boucle centrale tourne, pas espionner |
-| ☐ | Numéro Twilio canadien + enregistrement A2P/10DLC ou numéro sans frais vérifié | Sans ça, les textos sont bloqués |
+| ☐ | Numéro Twilio **sans frais** canadien + Toll-Free Verification (pas de numéro local : filtré au Canada) | Sans ça, les textos sont bloqués |
 | ☐ | Politique de confidentialité (**Loi 25** : responsable de la protection des renseignements personnels nommé, incidents à déclarer) et conditions d'utilisation (avec l'engagement « le gratuit ne rapetisse pas ») | Obligatoire au Québec, et pour les magasins |
 | ☐ | Adresse de support en français + engagement de réponse en moins de 24 h | Thème 5 : 13 avis sur un support lent |
 
